@@ -1,7 +1,11 @@
-tensorflow
-numpy
-pillow
 streamlit
-streamlit-drawable-canvas
+tensorflow
 tensorflow-datasets
+etils
+importlib_resources
+numpy
+pandas
+pillow
+scikit-learn
 matplotlib
+streamlit-drawable-canvas
