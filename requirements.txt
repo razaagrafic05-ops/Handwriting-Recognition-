@@ -4,3 +4,4 @@ pillow
 streamlit
 streamlit-drawable-canvas
 tensorflow-datasets
+matplotlib
